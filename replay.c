@@ -330,6 +330,8 @@ int replay_revisions(struct repository *repo, struct rev_info *revs,
 		updates->nr++;
 	}
 
+	updates->final_oid = last_commit->object.oid;
+
 	ret = 0;
 
 out:
